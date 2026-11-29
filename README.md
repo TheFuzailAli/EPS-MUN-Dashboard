@@ -91,8 +91,8 @@ The application ships with **8 pre-configured committees** using anonymized plac
 
 ## Documentation
 
-For a full operational walkthrough, see [`Unified_MUN_Dashboard_Operational_Manual_v3.pdf`](./Unified_MUN_Dashboard_Operational_Manual_v3.pdf).
+For a full operational walkthrough, see [`V2.2 - Manual`](./Unified_MUN_Dashboard_Operational_Manual_v3.pdf).
 
 ## Author
 
-**Fuzail Ali** — Built for EPS MUN Chapter VIII (Eastern Public School, Bhopal).
+**Fuzail Ali**
