@@ -13,7 +13,7 @@ A zero-dependency, offline-first Model United Nations (MUN) chairing and committ
 
 No build step, server, or internet connection is required.
 
-1. Download `V2.2 Dashboard (Redacted)` (or clone this repository).
+1. Download `V2.2 Dashboard (Redacted).html` (or clone this repository).
 2. Open the file in any modern browser (**Chrome, Edge, Firefox, or Safari**).
 3. Select your committee in **Roll Call** mode and begin chairing. All session data persists automatically in the browser's `localStorage`.
 
@@ -91,7 +91,7 @@ The application ships with **8 pre-configured committees** using anonymized plac
 
 ## Documentation
 
-For a full operational walkthrough, see [`V2.2 - Manual`](./V2.2 - Manual.html).
+For a full operational walkthrough, see [`V2.2 - Manual.pdf`](./V2.2%20-%20Manual.pdf).
 
 ## Author
 
