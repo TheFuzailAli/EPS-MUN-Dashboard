@@ -91,7 +91,7 @@ The application ships with **8 pre-configured committees** using anonymized plac
 
 ## Documentation
 
-For a full operational walkthrough, see [`V2.2 - Manual.pdf`](./V2.2%20-%20Manual).
+For a full operational walkthrough, see [`V2.2 - Manual.pdf`](./V2.2%20-%20Manual.pdf).
 
 ## Author
 
